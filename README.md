@@ -65,8 +65,8 @@ Applying up to 2 modifications per image
 
 Created: example_mod_0000.jpg ← [2 mods] channel_swap RGB → RBG | JPEG_compression quality=83
 
-Done! Modified images saved to './modified_images'
-Log written to 'modifications.log'
+Done! Modified images saved to '.data/modified_images'
+Log written to '.data/logs/modifications.log'
 Total images processed: 1
 ```
 
@@ -89,10 +89,6 @@ Total images processed: 1
 8. **Grayscale**: Converts to grayscale and back
 9. **Horizontal Flip**: Mirrors the image
 10. **Text Overlay**: Adds semi-transparent watermark text
-
-## License
-
-This project is open source. Please check for any license terms if distributing.
 
 ## Contributing
 
